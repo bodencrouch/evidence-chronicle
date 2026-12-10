@@ -1,0 +1,12 @@
+[project]
+name = "evidence-chronicle"
+version = "0.1.0"
+description = "Local-first evidence chronologies and one-message slide manifests"
+requires-python = ">=3.11"
+
+[project.scripts]
+evidence-chronicle = "evidence_chronicle:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
